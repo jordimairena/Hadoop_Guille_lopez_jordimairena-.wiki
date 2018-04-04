@@ -191,17 +191,51 @@ mundo,	1
 ````
 ### WordCount2
 ````
-como estas	14
-estas guillermo	2
-estas hey	12
-guillermo guillermo	3
-guillermo hola	2
-hey hey	13
-hey hola	13
-hola	1
-hola mundo	15
-mundo como	14
-mundo hey	1
+applicant tracker	1
+application	2
+application 0	1
+application been	1
+application design	1
+application development	10
+application engineering	1
+application for	2
+application hosting	1
+application tool	1
+application virtualization	1
+applications	4
+applications and	1
+applications are	1
+applications can	1
+applications services	1
+applications starts	1
+apply advanced	1
+apply for	1
+apply predefined	1
+apply to	1
+applying early	1
+appreciated for	2
+apprentices	1
+apprenticeship startup	1
+approach	1
+approach to	1
+approaching cs	1
+approvals	1
+approved	2
+approved flash	1
+approved for	2
+approved texas	1
+apps	7
+apps a	1
+apps amid	1
+apps appstore	1
+apps auto	1
+apps behind	1
+apps do	1
+apps eventually	1
+apps field	1
+apps for	7
+apps gets	1
+apps gps	1
 ````
 ## Conclusiones
     • Implementamos hadoop en single node.
